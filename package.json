@@ -1,0 +1,24 @@
+{
+  "name": "nukta-vscode-color-theme",
+  "displayName": "Nukta - Vscode Color Theme",
+  "description": "Nukta Vscode Cursor like color theme",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.105.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Nukta Color Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Nukta Color Theme-color-theme.json"
+      }
+    ]
+  },
+  "gitHub": {
+    "repository": "https://github.com/abdulhannanali/nukta-vscode-color-theme"
+  }
+}
